@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyber Club - Full Semester Syllabus</title>
+    <style>
+      /* --- CORE STYLES FROM YOUR MAIN PAGE --- */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      :root {
+        --dark-navy: #0d182a;
+        --medium-navy: #1a324f;
+        --bright-blue: #2a6190;
+        --white: #ffffff;
+        --light-gray: #f5f7fa;
+      }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+        line-height: 1.6;
+        color: var(--dark-navy);
+        background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+        overflow-x: hidden;
+      }
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      .section-title {
+        text-align: center;
+        font-size: 2.8rem;
+        color: var(--dark-navy);
+        margin-bottom: 1rem;
+        background: linear-gradient(
+          135deg,
+          var(--dark-navy),
+          var(--bright-blue)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .section-subtitle {
+        text-align: center;
+        max-width: 800px;
+        margin: 0 auto 2rem auto;
+        color: var(--medium-navy);
+        font-size: 1.2rem;
+        opacity: 0.9;
+      }
+      
+      /* --- SYLLABUS SPECIFIC STYLES --- */
+      .syllabus-section {
+        padding: 4rem 0;
+      }
+      .syllabus-logo {
+        max-width: 550px; /* Adjust size as needed */
+        height: auto;
+        margin: 0 auto 1rem;
+        display: block;
+        filter: drop-shadow(0 5px 15px rgba(0,0,0,0.1));
+      }
+       .intro-details {
+        max-width: 800px;
+        margin: 0 auto 3rem auto;
+        background-color: #e9ecef;
+        border-left: 4px solid var(--bright-blue);
+        padding: 1.5rem;
+        border-radius: 0 8px 8px 0;
+      }
+       .intro-details p {
+        color: var(--medium-navy);
+        margin-bottom: 0.5rem;
+      }
+      .syllabus-phase-title {
+        text-align: center;
+        font-size: 2.2rem;
+        color: var(--dark-navy);
+        margin-top: 4rem;
+        margin-bottom: 1rem;
+        border-top: 1px solid #ddd;
+        padding-top: 4rem;
+      }
+      .syllabus-phase-goal {
+        text-align: center;
+        font-size: 1.2rem;
+        font-style: italic;
+        color: var(--medium-navy);
+        max-width: 700px;
+        margin: 0 auto 3rem auto;
+      }
+      .syllabus-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+        gap: 2rem;
+      }
+      .syllabus-card {
+        background: white;
+        padding: 2rem;
+        border-radius: 16px;
+        box-shadow: 0 10px 40px rgba(13, 24, 42, 0.08);
+        transition: all 0.3s ease;
+        border-top: 4px solid var(--bright-blue);
+        display: flex;
+        flex-direction: column;
+      }
+      .syllabus-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 50px rgba(13, 24, 42, 0.12);
+      }
+      .syllabus-card h3 {
+        color: var(--dark-navy);
+        margin-bottom: 1.5rem;
+        font-size: 1.5rem;
+      }
+      .syllabus-card h4 {
+        color: var(--medium-navy);
+        font-size: 1rem;
+        margin-top: 1.25rem;
+        margin-bottom: 0.5rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        opacity: 0.8;
+      }
+      .syllabus-card p, .syllabus-card ul {
+        color: var(--medium-navy);
+        line-height: 1.7;
+      }
+      .syllabus-card ul {
+        list-style: none;
+        padding-left: 0;
+      }
+      .syllabus-card li {
+        margin-bottom: 0.5rem;
+        padding-left: 1.5rem;
+        position: relative;
+      }
+      .syllabus-card li::before {
+        content: "✓";
+        color: var(--bright-blue);
+        font-weight: bold;
+        position: absolute;
+        left: 0;
+      }
+
+       /* --- RESPONSIVE STYLES --- */
+       @media (max-width: 768px) {
+        .section-title {
+            font-size: 2.2rem;
+        }
+        .section-subtitle {
+            font-size: 1.1rem;
+        }
+        .syllabus-phase-title {
+            font-size: 1.8rem;
+        }
+        .syllabus-card {
+            padding: 1.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="syllabus-section">
+        <div class="container">
+          <img
+            src="Main_logo_transparent.png"
+            alt="UMB Cybersecurity Club Logo"
+            class="syllabus-logo"
+          />
+
+          <h1 class="section-title">UMass Boston Cyber Club: Fall 2025 Semester Plan</h1>
+          <p class="section-subtitle">
+            Each week will be supported by custom slides, hands-on activities, and supplementary learning resources from platforms like Immersive Labs, Hack The Box, and more to enhance your learning experience.
+          </p>
+
+          <div class="intro-details">
+            <p><strong>Mission Focus:</strong> To build practical skills through tool training, projects, and CTF competitions.</p>
+            <p><strong>Target Audience:</strong> Absolute beginners with an interest in cybersecurity.</p>
+          </div>
+
+          <h2 class="syllabus-phase-title">Phase 1: Building the Foundation</h2>
+          <p class="syllabus-phase-goal">(Weeks 1-5) Goal: To equip members with a core "CTF Toolkit" and the fundamental mindset for problem-solving.</p>
+          <div class="syllabus-grid">
+
+            <div class="syllabus-card">
+              <h3>Week 1: Welcome & The Hacker Mindset</h3>
+              <h4>Topic:</h4>
+              <p>What is Ethical Hacking? Introduction to Capture The Flag (CTF) competitions and common categories (Web, Forensics, Crypto, etc.).</p>
+              <h4>Primary Goal:</h4>
+              <p>To demystify cybersecurity, create a welcoming atmosphere, and achieve a "first win."</p>
+              <h4>In-Class Activity:</h4>
+              <p>A fun, simple, hands-on challenge like decoding Base64 or Caesar ciphers.</p>
+              <h4>Self-Paced Learning:</h4>
+              <p>Explore "Introduction to Cybersecurity" or "Career Pathways" modules on Immersive Labs.</p>
+            </div>
+
+            <div class="syllabus-card">
+              <h3>Week 2: Your First Tool: The Linux Command Line</h3>
+              <h4>Topic:</h4>
+              <p>Navigating the Linux filesystem and using essential commands (ls, cd, cat, grep, find).</p>
+              <h4>Primary Goal:</h4>
+              <p>To build confidence in the command line interface (CLI), the most essential tool for any cybersecurity professional.</p>
+              <h4>In-Class Activity:</h4>
+              <p>A "scavenger hunt" within a Linux virtual machine to find hidden flags in files.</p>
+              <h4>Self-Paced Learning:</h4>
+              <p>Complete the "Linux Fundamentals" lab series on Immersive Labs.</p>
+            </div>
+
+            <div class="syllabus-card">
+              <h3>Week 3: How the Web Works: Web Reconnaissance</h3>
+              <h4>Topic:</h4>
+              <p>The basics of HTTP/HTTPS, inspecting website source code, and discovering hidden directories.</p>
+              <h4>Primary Goal:</h4>
+              <p>To teach members how to look "under the hood" of any website to find information that isn't immediately visible.</p>
+              <h4>In-Class Activity:</h4>
+              <p>Use browser developer tools and a directory brute-forcing tool (like Gobuster) on a practice website.</p>
+              <h4>Self-Paced Learning:</h4>
+              <p>Work through the "Web Application Fundamentals" module on Immersive Labs.</p>
+            </div>
+
+            <div class="syllabus-card">
+              <h3>Week 4: Listening to the Network: Intro to Wireshark</h3>
+              <h4>Topic:</h4>
+              <p>Fundamentals of network traffic, packets, and protocols (TCP, UDP, HTTP).</p>
+              <h4>Primary Goal:</h4>
+              <p>To introduce network traffic analysis by capturing, filtering, and inspecting packets to extract data.</p>
+              <h4>In-Class Activity:</h4>
+              <p>Analyze a pre-made .pcap file in Wireshark to find hidden messages or credentials.</p>
+              <h4>Self-Paced Learning:</h4>
+              <p>Complete the "Networking Fundamentals" labs on Immersive Labs.</p>
+            </div>
+
+            <div class="syllabus-card">
+              <h3>Week 5: Automation Basics: Python for Security</h3>
+              <h4>Topic:</h4>
+              <p>Introduction to Python scripting for automating simple, repetitive tasks relevant to CTFs.</p>
+              <h4>Primary Goal:</h4>
+              <p>To show how a few lines of code can solve challenges that are tedious to do by hand.</p>
+              <h4>In-Class Activity:</h4>
+              <p>Write a simple Python script together to connect to a server or solve a basic cryptographic challenge.</p>
+              <h4>Self-Paced Learning:</h4>
+              <p>Take the "Introduction to Python" or "Scripting for Pentesters" course on Immersive Labs.</p>
+            </div>
+          </div>
+
+          <h2 class="syllabus-phase-title">Phase 2: Practical Application & Project Building</h2>
+          <p class="syllabus-phase-goal">(Weeks 6-11) Goal: To apply foundational skills in a collaborative environment, build portfolio pieces, and prepare for real-world competitions.</p>
+          <div class="syllabus-grid">
+
+            <div class="syllabus-card">
+              <h3>Week 6: Project Kickoff & Team Formation</h3>
+              <h4>Topic:</h4>
+              <p>Transition from guided learning to hands-on building. Introduce the semester project.</p>
+              <h4>Primary Goal:</h4>
+              <p>For members to form teams and choose a project that interests them.</p>
+              <h4>Project Options:</h4>
+              <ul>
+                <li>CTF Challenge Design</li>
+                <li>Home Lab Build-Out Guide</li>
+                <li>Vulnerable Web App Creation</li>
+              </ul>
+            </div>
+
+            <div class="syllabus-card">
+              <h3>Weeks 7-9: In-Class Project Work & Mentorship</h3>
+              <h4>Topic:</h4>
+              <p>Dedicated workshop time for teams to build their projects.</p>
+              <h4>Primary Goal:</h4>
+              <p>To make tangible progress on projects with guidance from the instructor and peers.</p>
+              <h4>In-Class Activity:</h4>
+              <p>The instructor acts as a mentor, floating between teams to answer questions, troubleshoot issues, and offer guidance.</p>
+              <h4>Self-Paced Learning:</h4>
+              <p>Use the Immersive Labs platform as a primary resource to solve specific problems encountered in projects.</p>
+            </div>
+
+            <div class="syllabus-card">
+              <h3>Week 10: Project Showcase</h3>
+              <h4>Topic:</h4>
+              <p>Teams present their finished projects to the club.</p>
+              <h4>Primary Goal:</h4>
+              <p>To share knowledge, practice communication skills, and celebrate the work accomplished during the semester.</p>
+              <h4>In-Class Activity:</h4>
+              <p>Each team gives a short, 5-minute presentation on what they built, what they learned, and the challenges they faced.</p>
+            </div>
+            
+            <div class="syllabus-card">
+              <h3>Week 11: The Capstone: Internal CTF Competition</h3>
+              <h4>Topic:</h4>
+              <p>A club-wide Capture The Flag event using challenges from a platform like picoCTF, TryHackMe, or custom-built ones.</p>
+              <h4>Primary Goal:</h4>
+              <p>To apply all the skills learned throughout the semester in a fun, friendly, and competitive environment.</p>
+              <h4>In-Class Activity:</h4>
+              <p>Members work in their teams to solve as many challenges as possible within the hour. Prizes can be awarded!</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
